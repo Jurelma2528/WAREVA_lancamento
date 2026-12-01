@@ -1,69 +1,122 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Formulario from "@/src/components/Formulario";
+import Contactos from "@/src/components/Contactos";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
+    <main>
+      {/* Navbar */}
+      <header className="navbar">
+        <a href="#inicio" className="logo">
+          <img src="/logotipo.png" alt="WAREVA Digital" /><span>.</span>
+        </a>
+
+        <nav>
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre nós</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#evento">Evento</a>
+          <a href="#contactos">Contactos</a>
+        </nav>
+
+        <a href="#inscricao" className="nav-button">
+          Participar
+        </a>
+      </header>
+
+      {/*  Secção Hero */}
+      <section className="hero" id="inicio">
+        <div className="hero-content">
+          <span className="hero-tag">
+            LANÇAMENTO OFICIAL
+          </span>
+
           <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
+            O futuro digital
+            <br />
+            começa <span>aqui.</span>
           </h1>
+
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+            Conheça a WAREVA Digital.
+            Uma nova visão tecnológica para
+            conectar pessoas, transformar negócios
+            e criar soluções digitais.
           </p>
+
+          <div className="hero-buttons">
+            <a href="#inscricao" className="primary-button">
+              Participar do lançamento
+            </a>
+
+            <a href="#sobre" className="secondary-button">
+              Conhecer a WAREVA
+            </a>
+          </div>
+
+          <div className="event-info">
+            <span>Evento online</span>
+            <span>Data: 17/12/2026</span>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="hero-image">
+               < img src="/logo&slogan.png" alt="Tecnologia e inovação" />
+
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Sobre */}
+      <section id="sobre" className="section">
+        <h2>Sobre a WAREVA Digital</h2>
+        <p>
+          Somos uma empresa dedicada ao desenvolvimento
+          de soluções tecnológicas, à inovação e à
+          transformação digital.
+        </p>
+
+        <a href="http://938851106" target="_blank"><h2>Entar em  contacto no whatsApp</h2></a>
+      </section>
+
+      {/* Serviços */}
+      <section id="servicos" className="section">
+        <h2>O que fazemos</h2>
+        <p>
+          Desenvolvemos websites, aplicações e sistemas
+          digitais para responder às necessidades de
+          empresas e empreendedores.
+        </p>
+      </section>
+
+      {/* Evento */}
+      <section id="evento" className="section">
+        <h2>O nosso lançamento</h2>
+        <p>
+          Junta-te a nós na apresentação oficial da
+          WAREVA Digital.
+        </p>
+        <p>Data: 17/12/2026</p>
+        <p>Local: Online</p>
+      </section>
+
+
+      {/* Inscrição */}
+      <section id="inscricao" className="section">
+        
+        <Formulario />
+      </section>
+
+            {/* Contactos */}
+      <section id="contactos" className="section">
+        <h2>Entre em contacto</h2>
+        <Contactos />
+      </section>
+
+
+      {/* Footer */}
+      <footer className="footer">
+        <p>© 2026 WAREVA Digital. Todos os direitos reservados.</p>
+        <p>Tecnologia que conecta. Inovação que transforma.</p>
+      </footer>
+    </main>
   );
 }
