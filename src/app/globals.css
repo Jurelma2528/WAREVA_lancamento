@@ -402,11 +402,20 @@ a {
 
   .hero {
     padding: 80px 6%;
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+    flex-direction: column;
     min-height: 550px;
   }
 
   .hero-content > p {
     font-size: 15px;
+  }
+
+  .hero .hero-tag{
+      font-size: 10px;
+      font-weight: 200px;
   }
 
   .event-info {
@@ -419,14 +428,6 @@ a {
   }
 }
 
-.hero {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  min-height: 90vh;
-  padding: 100px 8%;
-}
 
 .hero-content {
   flex: 1;
@@ -437,9 +438,11 @@ a {
   display: flex;
   justify-content: center;
   align-items: center;
+  padding-top: 10px;
   }
 
 .hero-image img {
+   padding-top: 10px;
   width: 100%;
   max-width: 550px;
   height: auto;

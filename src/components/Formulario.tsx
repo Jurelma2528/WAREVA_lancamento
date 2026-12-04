@@ -1,4 +1,31 @@
+"use client"
+import {useState} from "react"
+
+
+
 export default function Formulario() {
+
+const [nome, setNome] = useState("")
+const [telefone, setTelefone] = useState("")
+
+
+function enviarParaEmail(e: any){
+ 
+   e.preventDefault()
+
+    if(!nome || !telefone){
+      alert("Preencha o nome e o telefone")
+      return
+    }
+
+   const Email = "fernandojurelma9@gmail.com"
+   const assunto = "Nova inscrição - Lançamento WAREVA"
+   const corpo = `Nome: ${nome}\nTelefone: ${telefone}`  
+   window.location.href = `mailto:${Email}?subject=${encodeURIComponent(assunto)}
+    &body=${encodeURIComponent(corpo)}`
+
+}
+
   return (
     <section className="registration" id="inscricao">
 
@@ -19,7 +46,7 @@ export default function Formulario() {
           oficial da WAREVA Digital.
         </p>
 
-        <form>
+        <form onSubmit={enviarParaEmail}>
 
           <div className="form-group">
             <label htmlFor="nome">
@@ -30,6 +57,7 @@ export default function Formulario() {
               type="text"
               id="nome"
               name="nome"
+              onChange={(e)=>setNome(e.target.value)}
               placeholder="Digite o seu nome completo"
               required
             />
@@ -44,6 +72,7 @@ export default function Formulario() {
               type="tel"
               id="telefone"
               name="telefone"
+              onChange={(e)=>setTelefone(e.target.value)}
               placeholder=" 9XX XXX XXX"
               required
             />

@@ -22,7 +22,7 @@ export default function Contactos() {
   <div className="social-container">
 
     <a
-      href="https://wa.me/244XXXXXXXXX"
+      href="https://wa.me/938851106"
       target="_blank"
       rel="noopener noreferrer"
       className="social-card"
@@ -42,7 +42,7 @@ export default function Contactos() {
     </a>
 
     <a
-      href="https://www.tiktok.com/@SEU_PERFIL"
+      href="https://www.tiktok.com/@wareva.digital?_r=1&_t=ZS-9BvbuaeCvGn"
       target="_blank"
       rel="noopener noreferrer"
       className="social-card"
